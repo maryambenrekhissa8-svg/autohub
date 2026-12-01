@@ -1,0 +1,9 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Dépendances éventuelles
+node_modules/
+
+# Réglages personnels de l'éditeur
+.vscode/
