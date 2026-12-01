@@ -1,7 +1,7 @@
-# 2. Arborescence et périmètre fonctionnel
+﻿# 2. Arborescence et périmètre fonctionnel
 
 ## 2.1 Arborescence des pages
-
+```
 Accueil (index.html)
 ├── Catalogue (catalogue.html)
 │   └── Détail d'un véhicule (vehicule.html?id=…)
@@ -9,7 +9,7 @@ Accueil (index.html)
 ├── Comparateur (comparateur.html)
 ├── Favoris (favoris.html)
 └── Contact (contact.html)
-
+```
 Les 6 pages partagent le même en-tête (logo, navigation, bouton de thème) et le même pied de page.
 
 | Page | Rôle | Contenu principal |
