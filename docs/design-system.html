@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design system – AutoHub</title>
+  <link rel="stylesheet" href="../css/main.css">
+  <style>
+    /* Styles propres à cette page de test uniquement */
+    .demo-swatches {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+      gap: var(--space-4);
+    }
+    .demo-swatch {
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background-color: var(--color-surface);
+      font-size: var(--text-sm);
+    }
+    .demo-swatch span {
+      display: block;
+      height: 4rem;
+    }
+    .demo-swatch code {
+      display: block;
+      padding: var(--space-2) var(--space-3);
+    }
+    .demo-box {
+      padding: var(--space-5);
+      border-radius: var(--radius-md);
+      background-color: var(--color-surface);
+      border: 1px solid var(--color-border);
+      box-shadow: var(--shadow-sm);
+    }
+    .demo-space {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+      font-size: var(--text-sm);
+    }
+    .demo-space span {
+      display: block;
+      height: 1rem;
+      background-color: var(--color-accent);
+      border-radius: var(--radius-sm);
+    }
+    .demo-media {
+      aspect-ratio: 16 / 10;
+      border-radius: var(--radius-md);
+      background: radial-gradient(ellipse at 50% 35%, var(--color-media-from), var(--color-media-to));
+    }
+    .demo-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .demo-toggle {
+      padding: var(--space-2) var(--space-4);
+      border: 0;
+      border-radius: var(--radius-full);
+      background-color: var(--color-accent);
+      color: var(--color-on-accent);
+      font-weight: var(--weight-semibold);
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <div class="site">
+    <header class="section">
+      <div class="container stack">
+        <h1>Design system AutoHub</h1>
+        <p class="text-muted">Page de test : couleurs, typographie, espacements et mises en page.</p>
+        <p><button class="demo-toggle" type="button" data-toggle-theme>Changer de thème</button></p>
+      </div>
+    </header>
+
+    <main id="contenu">
+      <section class="section">
+        <div class="container stack">
+          <h2>1. Couleurs (niveau 2 : sémantiques)</h2>
+          <div class="demo-swatches">
+            <div class="demo-swatch"><span style="background: var(--color-bg)"></span><code>--color-bg</code></div>
+            <div class="demo-swatch"><span style="background: var(--color-surface)"></span><code>--color-surface</code></div>
+            <div class="demo-swatch"><span style="background: var(--color-surface-alt)"></span><code>--color-surface-alt</code></div>
+            <div class="demo-swatch"><span style="background: var(--color-text)"></span><code>--color-text</code></div>
+            <div class="demo-swatch"><span style="background: var(--color-text-muted)"></span><code>--color-text-muted</code></div>
+            <div class="demo-swatch"><span style="background: var(--color-border-strong)"></span><code>--color-border-strong</code></div>
+            <div class="demo-swatch"><span style="background: var(--color-accent)"></span><code>--color-accent</code></div>
+            <div class="demo-swatch"><span style="background: var(--color-success)"></span><code>--color-success</code></div>
+            <div class="demo-swatch"><span style="background: var(--color-danger)"></span><code>--color-danger</code></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container stack">
+          <h2>2. Typographie</h2>
+          <h1>Titre h1 – Space Grotesk 700</h1>
+          <h2>Titre h2 – Space Grotesk 700</h2>
+          <h3>Titre h3 – Space Grotesk 700</h3>
+          <h4>Titre h4 – Space Grotesk 700</h4>
+          <p>Texte courant en Inter 400. AutoHub aide à découvrir, comparer et choisir une voiture vendue en Tunisie. <strong>Texte en gras (Inter 600).</strong> <a href="#contenu">Ceci est un lien.</a></p>
+          <p class="text-muted">Texte secondaire (--color-text-muted).</p>
+          <p class="text-muted">Astuce : appuie sur Tab pour voir le focus orange et le lien « Aller au contenu ».</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container stack">
+          <h2>3. Espacements</h2>
+          <div class="demo-space"><span style="width: var(--space-1)"></span>--space-1</div>
+          <div class="demo-space"><span style="width: var(--space-2)"></span>--space-2</div>
+          <div class="demo-space"><span style="width: var(--space-4)"></span>--space-4</div>
+          <div class="demo-space"><span style="width: var(--space-6)"></span>--space-6</div>
+          <div class="demo-space"><span style="width: var(--space-8)"></span>--space-8</div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container stack">
+          <h2>4. Mise en page 1 : grille (1, 2 puis 3 colonnes)</h2>
+          <div class="grid">
+            <div class="demo-media"><img src="../assets/img/vehicules/peugeot-208.png" alt="Peugeot 208"></div>
+            <div class="demo-media"><img src="../assets/img/vehicules/kia-sportage.png" alt="Kia Sportage"></div>
+            <div class="demo-media"><img src="../assets/img/vehicules/porsche-911.png" alt="Porsche 911"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container stack">
+          <h2>5. Mise en page 2 : barre latérale (ordinateur)</h2>
+          <div class="layout-sidebar">
+            <div class="demo-box">Filtres</div>
+            <div class="demo-box">Résultats</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container stack">
+          <h2>6. Mise en page 3 : deux colonnes (tablette et plus)</h2>
+          <div class="layout-split">
+            <div class="demo-media"><img src="../assets/img/vehicules/bmw-serie-3.png" alt="BMW Série 3"></div>
+            <div class="demo-box stack">
+              <h3>BMW Série 3 320i</h3>
+              <p class="text-muted">Photo à gauche, informations à droite.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="section">
+      <div class="container text-center text-muted">AutoHub – page de test du design system</div>
+    </footer>
+  </div>
+
+  <script>
+    // Bouton de test : bascule entre le mode clair et le mode sombre
+    const root = document.documentElement;
+    document.querySelector("[data-toggle-theme]").addEventListener("click", () => {
+      const sombre = root.dataset.theme === "dark" ||
+        (!root.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
+      root.dataset.theme = sombre ? "light" : "dark";
+    });
+  </script>
+</body>
+</html>
