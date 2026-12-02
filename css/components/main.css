@@ -1,0 +1,16 @@
+/* AutoHub – point d'entrée CSS (seul fichier relié aux pages HTML) */
+
+/* 1. Ordre des couches : une couche placée plus loin l'emporte sur les précédentes */
+@layer reset, tokens, base, layout, components, utilities;
+
+/* 2. Polices */
+@import url("fonts.css");
+
+/* 3. Design system */
+@import url("reset.css");
+@import url("tokens.css");
+@import url("base.css");
+@import url("layout.css");
+@import url("utilities.css");
+
+/* 4. Composants (ajoutés à l'étape 5) */
