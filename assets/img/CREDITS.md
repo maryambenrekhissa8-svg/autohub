@@ -7,7 +7,7 @@ Photos de presse des constructeurs, détourées et mises au même format (1200 �
 | vehicules/bmw-m4.png | © BMW AG | |
 | vehicules/bmw-serie-3.png | © BMW AG | |
 | vehicules/hyundai-elantra.png | © Hyundai Motor Company | |
-| vehicules/hyundai-i10.png | © Hyundai Motor Company | |
+| vehicules/hyundai-i10.png | © Hyundai Motor Company | Site officiel Hyundai (photo constructeur) |
 | vehicules/hyundai-tucson.png | © Hyundai Motor Company | |
 | vehicules/kia-picanto.png | © Kia Corporation | |
 | vehicules/kia-sportage.png | © Kia Corporation | |
@@ -17,4 +17,4 @@ Photos de presse des constructeurs, détourées et mises au même format (1200 �
 | vehicules/peugeot-308.png | © Stellantis / Peugeot | |
 | vehicules/porsche-911.png | © Porsche AG | |
 | vehicules/toyota-corolla.png | © Toyota Motor Corporation | |
-| vehicules/volkswagen-golf.png | © Volkswagen AG | |
+| vehicules/volkswagen-golf.png | © Volkswagen AG | Site officiel Volkswagen (photo constructeur) |
