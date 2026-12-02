@@ -1,0 +1,99 @@
+@layer components {
+  .form {
+    display: grid;
+    gap: var(--space-5);
+  }
+
+  /* Deux champs côte à côte à partir de la tablette */
+  .form__row {
+    display: grid;
+    gap: var(--space-5);
+  }
+
+  .field {
+    display: grid;
+    gap: var(--space-2);
+  }
+
+  .field__label {
+    font-weight: var(--weight-semibold);
+  }
+
+  /* Astérisque des champs obligatoires */
+  .field__required {
+    color: var(--color-danger);
+  }
+
+  .field__hint {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  /* Champ de saisie, liste déroulante et zone de texte */
+  .field__input {
+    width: 100%;
+    min-height: 2.75rem;
+    padding: var(--space-2) var(--space-3);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-md);
+    color: var(--color-text);
+  }
+
+  textarea.field__input {
+    min-height: 8rem;
+    resize: vertical;
+  }
+
+  select.field__input {
+    cursor: pointer;
+  }
+
+  .field__input:hover {
+    border-color: var(--color-text-muted);
+  }
+
+  .field__input:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 1px;
+    border-color: var(--color-focus);
+  }
+
+  /* Champ en erreur (ajouté par le JavaScript de validation) */
+  .field__input[aria-invalid="true"] {
+    border: 2px solid var(--color-danger);
+  }
+
+  .field__error {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+    font-size: var(--text-sm);
+    font-weight: var(--weight-semibold);
+    color: var(--color-danger);
+  }
+
+  .field__error:empty {
+    display: none;
+  }
+
+  /* Case à cocher avec son texte */
+  .checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-2);
+  }
+
+  .checkbox input {
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-top: 0.15em;
+    accent-color: var(--color-accent);
+  }
+
+  @media (min-width: 48em) {
+    .form__row {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+}
