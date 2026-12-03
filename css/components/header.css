@@ -44,6 +44,7 @@
   .nav {
     flex-basis: 100%;
     order: 3;
+    min-width: 0; /* sinon la ligne de liens élargit toute la page sur mobile */
   }
 
   .nav__list {
