@@ -10,6 +10,7 @@
     min-height: 100vh;
     display: grid;
     grid-template-rows: auto 1fr auto;
+    grid-template-columns: minmax(0, 1fr); /* empêche un contenu large d'élargir toute la page */
   }
 
   /* Espace vertical entre les sections */

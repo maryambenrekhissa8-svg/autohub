@@ -1,0 +1,69 @@
+@layer layout {
+  /* Conteneur centré, avec une marge sur les côtés en mobile */
+  .container {
+    width: min(100% - 2 * var(--space-4), var(--container-max));
+    margin-inline: auto;
+  }
+
+  /* Structure de page : en-tête, contenu, pied de page collé en bas */
+  .site {
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+  }
+
+  /* Espace vertical entre les sections */
+  .section {
+    padding-block: var(--space-7);
+  }
+
+  /* Pile : espace régulier entre les éléments */
+  .stack {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  /* Mise en page 1 : grille de cartes (1, puis 2, puis 3 colonnes) */
+  .grid {
+    display: grid;
+    gap: var(--space-5);
+    grid-template-columns: 1fr;
+  }
+
+  /* Mise en page 2 : catalogue, filtres à gauche et résultats à droite */
+  .layout-sidebar {
+    display: grid;
+    gap: var(--space-6);
+  }
+
+  /* Mise en page 3 : page détail, photo et informations côte à côte */
+  .layout-split {
+    display: grid;
+    gap: var(--space-6);
+  }
+
+  /* Tablette : 768 px et plus */
+  @media (min-width: 48em) {
+    .grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .layout-split {
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+    }
+  }
+
+  /* Ordinateur : 1024 px et plus */
+  @media (min-width: 64em) {
+    .grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .layout-sidebar {
+      grid-template-columns: 18rem 1fr;
+      align-items: start;
+    }
+  }
+}
