@@ -6,6 +6,11 @@
     background: radial-gradient(ellipse at 50% 35%, var(--color-media-from), var(--color-media-to));
   }
 
+  .vehicle__media picture {
+    display: block;
+    height: 100%;
+  }
+
   .vehicle__media img {
     width: 100%;
     height: 100%;
