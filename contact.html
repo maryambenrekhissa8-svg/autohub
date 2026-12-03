@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contactez AutoHub pour une question sur un modèle ou une demande d&#x27;essai.">
+  <meta name="color-scheme" content="light dark">
+  <title>Contact – AutoHub</title>
+  <link rel="preload" href="assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/space-grotesk-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <div class="site">
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="logo" href="index.html">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#car"></use></svg>
+          AutoHub
+        </a>
+
+        <div class="site-header__actions">
+          <button class="btn btn--ghost btn--icon" type="button" aria-label="Activer le mode sombre" data-theme-toggle hidden>
+            <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#moon"></use></svg>
+          </button>
+          <button class="btn btn--ghost btn--icon nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu" data-nav-toggle>
+            <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#menu"></use></svg>
+          </button>
+        </div>
+
+        <nav class="nav" id="menu" aria-label="Navigation principale">
+          <ul class="nav__list" role="list">
+            <li><a class="nav__link" href="index.html">Accueil</a></li>
+            <li><a class="nav__link" href="catalogue.html">Catalogue</a></li>
+            <li><a class="nav__link" href="comparateur.html">Comparateur</a></li>
+            <li><a class="nav__link" href="favoris.html">Favoris <span class="nav__count" data-favoris-compteur hidden>0</span></a></li>
+            <li><a class="nav__link" href="contact.html" aria-current="page">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenu" tabindex="-1">
+      <section class="page-header">
+        <div class="container stack">
+          <nav class="breadcrumb" aria-label="Fil d'Ariane">
+            <ol role="list">
+              <li><a href="index.html">Accueil</a></li>
+              <li aria-current="page">Contact</li>
+            </ol>
+          </nav>
+          <h1 class="page-header__title">Contact</h1>
+          <p class="page-header__lead">Une question sur un modèle, une demande d'essai ? Écrivez-nous, nous vous répondrons rapidement.</p>
+        </div>
+      </section>
+
+      <div class="section">
+        <div class="container contact-layout">
+          <section aria-labelledby="formulaire-titre">
+            <h2 class="visually-hidden" id="formulaire-titre">Formulaire de contact</h2>
+            <form class="form" action="contact.html" method="post" data-contact-form>
+              <p class="field__hint">Les champs marqués d'un <span class="field__required" aria-hidden="true">*</span> sont obligatoires.</p>
+              <div class="form__row">
+                <div class="field">
+                  <label class="field__label" for="nom">Nom complet <span class="field__required" aria-hidden="true">*</span></label>
+                  <input class="field__input" id="nom" name="nom" type="text" autocomplete="name" required minlength="2" aria-describedby="nom-erreur">
+                  <p class="field__error" id="nom-erreur" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="email">E-mail <span class="field__required" aria-hidden="true">*</span></label>
+                  <input class="field__input" id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-erreur">
+                  <p class="field__error" id="email-erreur" aria-live="polite"></p>
+                </div>
+              </div>
+              <div class="form__row">
+                <div class="field">
+                  <label class="field__label" for="sujet">Sujet</label>
+                  <select class="field__input" id="sujet" name="sujet">
+                    <option value="information">Demande d'information</option>
+                    <option value="essai">Demander un essai</option>
+                    <option value="autre">Autre</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="vehicule">Véhicule concerné</label>
+                  <select class="field__input" id="vehicule" name="vehicule">
+                    <option value="">Aucun en particulier</option>
+                      <option value="hyundai-i10">Hyundai Grand i10 1.2 L GLS</option>
+                      <option value="kia-picanto">Kia Picanto 1.2 L Smart BVM</option>
+                      <option value="peugeot-208">Peugeot 208 1.2 L Style</option>
+                      <option value="volkswagen-golf">Volkswagen Golf 8 1.4 L TSI Drive</option>
+                      <option value="peugeot-308">Peugeot 308 1.2 Hybrid 145 e-DCS6</option>
+                      <option value="mg4">MG MG4 Electric 51 kWh</option>
+                      <option value="toyota-corolla">Toyota Corolla Hatchback Hybride 1.8 140</option>
+                      <option value="hyundai-elantra">Hyundai Elantra 1.6 GDi Hybride 141</option>
+                      <option value="bmw-serie-3">BMW Série 3 320i Business Line</option>
+                      <option value="hyundai-tucson">Hyundai Tucson Hybride 1.6 T-GDI 2WD Intuitive</option>
+                      <option value="kia-sportage">Kia Sportage 1.6 T-GDI 7-DCT Motion</option>
+                      <option value="peugeot-3008">Peugeot 3008 1.2 Hybrid 145 e-DCS6</option>
+                      <option value="bmw-m4">BMW M4 Competition M xDrive Coupé</option>
+                      <option value="porsche-911">Porsche 911 Carrera</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label class="field__label" for="message">Message <span class="field__required" aria-hidden="true">*</span></label>
+                <p class="field__hint" id="message-aide">20 caractères minimum.</p>
+                <textarea class="field__input" id="message" name="message" required minlength="20" aria-describedby="message-aide message-erreur"></textarea>
+                <p class="field__error" id="message-erreur" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label class="checkbox">
+                  <input type="checkbox" id="consentement" name="consentement" required aria-describedby="consentement-erreur">
+                  <span>J'accepte que mes données soient utilisées uniquement pour répondre à ma demande. <span class="field__required" aria-hidden="true">*</span></span>
+                </label>
+                <p class="field__error" id="consentement-erreur" aria-live="polite"></p>
+              </div>
+              <p><button class="btn btn--primary" type="submit"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#mail"></use></svg>Envoyer le message</button></p>
+              <p class="form__success" role="status" data-contact-succes hidden></p>
+            </form>
+          </section>
+
+          <aside class="contact-card" aria-labelledby="coordonnees-titre">
+            <h2 class="contact-card__title" id="coordonnees-titre">Nos coordonnées</h2>
+            <ul class="contact-card__list" role="list">
+              <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#map-pin"></use></svg><span>Sfax, Tunisie</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#mail"></use></svg><a href="mailto:contact@autohub.example">contact@autohub.example</a></li>
+              <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#calendar"></use></svg><span>Du lundi au samedi, de 9 h à 18 h</span></li>
+            </ul>
+            <p class="text-muted">Projet étudiant : aucun message n'est réellement envoyé.</p>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__inner">
+          <div>
+            <p class="site-footer__title">AutoHub</p>
+            <p>Découvrez, comparez et choisissez votre voiture parmi des modèles vendus en Tunisie.</p>
+          </div>
+          <div>
+            <p class="site-footer__title">Navigation</p>
+            <ul class="site-footer__list" role="list">
+              <li><a href="catalogue.html">Catalogue</a></li>
+              <li><a href="comparateur.html">Comparateur</a></li>
+              <li><a href="favoris.html">Favoris</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="site-footer__title">Contact</p>
+            <ul class="site-footer__list" role="list">
+              <li><a href="contact.html">Nous écrire</a></li>
+              <li>Sfax, Tunisie</li>
+            </ul>
+          </div>
+        </div>
+        <p class="site-footer__bottom">© 2026 AutoHub – Projet Intégration Web (IIT Sfax). Prix relevés sur automobile.tn le 02/12/2026, à titre indicatif.</p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
