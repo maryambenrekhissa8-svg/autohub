@@ -1,0 +1,58 @@
+@layer components {
+  /* Barre au-dessus de la liste : nombre de favoris + choix de l'affichage */
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+  }
+
+  .view-toggle {
+    display: flex;
+    gap: var(--space-2);
+  }
+
+  /* Vue liste : une carte par ligne, la container query place la photo à gauche */
+  .grid--list {
+    grid-template-columns: 1fr;
+  }
+
+  @media (min-width: 48em) {
+    .grid.grid--list {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* Message quand il n'y a aucun favori */
+  .empty-state {
+    display: grid;
+    justify-items: center;
+    gap: var(--space-3);
+    padding: var(--space-8) var(--space-5);
+    text-align: center;
+    background-color: var(--color-surface);
+    border: 1px dashed var(--color-border-strong);
+    border-radius: var(--radius-lg);
+  }
+
+  .empty-state__icon {
+    display: grid;
+    place-items: center;
+    width: 4rem;
+    height: 4rem;
+    border-radius: var(--radius-full);
+    background-color: var(--color-surface-alt);
+    color: var(--color-accent);
+  }
+
+  .empty-state__icon .icon {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .empty-state__note {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+}
