@@ -1,0 +1,94 @@
+@layer components {
+  /* Photo principale sur le fond dégradé */
+  .vehicle__media {
+    aspect-ratio: 16 / 10;
+    border-radius: var(--radius-lg);
+    background: radial-gradient(ellipse at 50% 35%, var(--color-media-from), var(--color-media-to));
+  }
+
+  .vehicle__media img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .vehicle__title {
+    font-size: var(--text-2xl);
+  }
+
+  .vehicle__price {
+    font-family: var(--font-heading);
+    font-size: var(--text-2xl);
+    font-weight: var(--weight-bold);
+  }
+
+  .vehicle__price small {
+    font-family: var(--font-body);
+    font-size: var(--text-base);
+    font-weight: var(--weight-regular);
+    color: var(--color-text-muted);
+  }
+
+  .vehicle__price-note {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .vehicle__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+  }
+
+  /* Présentation + fiche technique */
+  .vehicle__details {
+    display: grid;
+    gap: var(--space-7);
+  }
+
+  .highlights {
+    display: grid;
+    gap: var(--space-2);
+    padding: 0;
+    list-style: none;
+  }
+
+  .highlights li {
+    display: flex;
+    gap: var(--space-2);
+  }
+
+  .highlights .icon {
+    color: var(--color-success);
+  }
+
+  /* Fiche technique : liste de définitions sur 2 colonnes */
+  .spec-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+    gap: var(--space-3);
+  }
+
+  .spec-list__item {
+    padding: var(--space-3) var(--space-4);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+  }
+
+  .spec-list dt {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .spec-list dd {
+    margin: 0;
+    font-weight: var(--weight-semibold);
+  }
+
+  @media (min-width: 64em) {
+    .vehicle__details {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+}

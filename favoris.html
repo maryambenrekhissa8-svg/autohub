@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Retrouvez les voitures enregistrées dans vos favoris AutoHub.">
+  <meta name="color-scheme" content="light dark">
+  <title>Mes favoris – AutoHub</title>
+  <link rel="preload" href="assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/space-grotesk-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <div class="site">
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="logo" href="index.html">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#car"></use></svg>
+          AutoHub
+        </a>
+
+        <div class="site-header__actions">
+          <button class="btn btn--ghost btn--icon" type="button" aria-label="Activer le mode sombre" data-theme-toggle hidden>
+            <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#moon"></use></svg>
+          </button>
+          <button class="btn btn--ghost btn--icon nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu" data-nav-toggle>
+            <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#menu"></use></svg>
+          </button>
+        </div>
+
+        <nav class="nav" id="menu" aria-label="Navigation principale">
+          <ul class="nav__list" role="list">
+            <li><a class="nav__link" href="index.html">Accueil</a></li>
+            <li><a class="nav__link" href="catalogue.html">Catalogue</a></li>
+            <li><a class="nav__link" href="comparateur.html">Comparateur</a></li>
+            <li><a class="nav__link" href="favoris.html" aria-current="page">Favoris <span class="nav__count" data-favoris-compteur hidden>0</span></a></li>
+            <li><a class="nav__link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenu" tabindex="-1">
+      <section class="page-header">
+        <div class="container stack">
+          <nav class="breadcrumb" aria-label="Fil d'Ariane">
+            <ol role="list">
+              <li><a href="index.html">Accueil</a></li>
+              <li aria-current="page">Favoris</li>
+            </ol>
+          </nav>
+          <h1 class="page-header__title">Mes favoris</h1>
+          <p class="page-header__lead">Les voitures que vous avez enregistrées, sur cet appareil.</p>
+        </div>
+      </section>
+
+      <div class="section">
+        <div class="container stack">
+          <div class="toolbar" data-js-only hidden>
+            <p class="toolbar__count" role="status" data-favoris-total><strong>0</strong> favori</p>
+            <div class="view-toggle" role="group" aria-label="Affichage">
+              <button class="btn btn--secondary btn--small" type="button" aria-pressed="true" data-vue="grille"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#package"></use></svg>Grille</button>
+              <button class="btn btn--secondary btn--small" type="button" aria-pressed="false" data-vue="liste"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#menu"></use></svg>Liste</button>
+            </div>
+          </div>
+
+          <ul class="grid" role="list" data-favoris-liste></ul>
+
+          <div class="empty-state" data-favoris-vide>
+            <span class="empty-state__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#heart"></use></svg></span>
+            <h2 class="empty-state__title">Aucun favori pour l'instant</h2>
+            <p>Dans le catalogue, cliquez sur le cœur d'une voiture pour la retrouver ici.</p>
+            <noscript><p class="empty-state__note">Les favoris nécessitent JavaScript, qui semble désactivé dans votre navigateur.</p></noscript>
+            <a class="btn btn--primary" href="catalogue.html">Parcourir le catalogue</a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__inner">
+          <div>
+            <p class="site-footer__title">AutoHub</p>
+            <p>Découvrez, comparez et choisissez votre voiture parmi des modèles vendus en Tunisie.</p>
+          </div>
+          <div>
+            <p class="site-footer__title">Navigation</p>
+            <ul class="site-footer__list" role="list">
+              <li><a href="catalogue.html">Catalogue</a></li>
+              <li><a href="comparateur.html">Comparateur</a></li>
+              <li><a href="favoris.html">Favoris</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="site-footer__title">Contact</p>
+            <ul class="site-footer__list" role="list">
+              <li><a href="contact.html">Nous écrire</a></li>
+              <li>Sfax, Tunisie</li>
+            </ul>
+          </div>
+        </div>
+        <p class="site-footer__bottom">© 2026 AutoHub – Projet Intégration Web (IIT Sfax). Prix relevés sur automobile.tn le 02/12/2026, à titre indicatif.</p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

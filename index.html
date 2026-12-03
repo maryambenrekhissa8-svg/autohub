@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AutoHub : catalogue de voitures neuves vendues en Tunisie, avec prix en dinars, fiches techniques, comparateur et favoris.">
+  <meta name="color-scheme" content="light dark">
+  <title>AutoHub – Découvrez et comparez des voitures vendues en Tunisie</title>
+  <link rel="preload" href="assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/space-grotesk-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <div class="site">
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="logo" href="index.html">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#car"></use></svg>
+          AutoHub
+        </a>
+
+        <div class="site-header__actions">
+          <button class="btn btn--ghost btn--icon" type="button" aria-label="Activer le mode sombre" data-theme-toggle hidden>
+            <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#moon"></use></svg>
+          </button>
+          <button class="btn btn--ghost btn--icon nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu" data-nav-toggle>
+            <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#menu"></use></svg>
+          </button>
+        </div>
+
+        <nav class="nav" id="menu" aria-label="Navigation principale">
+          <ul class="nav__list" role="list">
+            <li><a class="nav__link" href="index.html" aria-current="page">Accueil</a></li>
+            <li><a class="nav__link" href="catalogue.html">Catalogue</a></li>
+            <li><a class="nav__link" href="comparateur.html">Comparateur</a></li>
+            <li><a class="nav__link" href="favoris.html">Favoris <span class="nav__count" data-favoris-compteur hidden>0</span></a></li>
+            <li><a class="nav__link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenu" tabindex="-1">
+      <section class="hero" aria-labelledby="hero-titre">
+        <div class="container hero__inner">
+          <div class="hero__content stack">
+            <p class="hero__eyebrow"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#search"></use></svg>Découverte automobile en Tunisie</p>
+            <h1 class="hero__title" id="hero-titre">Trouvez la voiture <em>qui vous ressemble</em></h1>
+            <p class="hero__lead">Parcourez 14 modèles, filtrez-les selon vos critères, comparez-les côte à côte et gardez vos coups de cœur en favoris.</p>
+            <form class="quick-search" action="catalogue.html" method="get" role="search">
+              <label class="visually-hidden" for="recherche-rapide">Rechercher une marque ou un modèle</label>
+              <input class="field__input quick-search__input" id="recherche-rapide" name="q" type="search" placeholder="Marque ou modèle, ex. : Sportage">
+              <button class="btn btn--primary" type="submit"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#search"></use></svg>Rechercher</button>
+            </form>
+            <p class="hero__links">
+              <a class="btn btn--secondary" href="catalogue.html">Voir tout le catalogue</a>
+              <a class="btn btn--ghost" href="comparateur.html"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#arrow-left-right"></use></svg>Comparer des modèles</a>
+            </p>
+          </div>
+          <div class="hero__media">
+            <img src="assets/img/vehicules/hyundai-tucson.png" alt="Hyundai Tucson Hybride vu de trois quarts avant" width="1200" height="750">
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="categories-titre">
+        <div class="container stack">
+          <h2 id="categories-titre">Parcourir par catégorie</h2>
+          <ul class="category-grid" role="list">
+            <li>
+              <a class="category-tile" href="catalogue.html?categorie=Citadine">
+                <svg class="icon category-tile__icon" aria-hidden="true"><use href="assets/icons/sprite.svg#car"></use></svg>
+                <span class="category-tile__name">Citadines</span>
+                <span class="category-tile__text">Petites, sobres et faciles à garer en ville.</span>
+                <span class="category-tile__count">3 modèles</span>
+              </a>
+            </li>
+            <li>
+              <a class="category-tile" href="catalogue.html?categorie=Compacte">
+                <svg class="icon category-tile__icon" aria-hidden="true"><use href="assets/icons/sprite.svg#car"></use></svg>
+                <span class="category-tile__name">Compactes</span>
+                <span class="category-tile__text">Le bon compromis entre espace et maniabilité.</span>
+                <span class="category-tile__count">4 modèles</span>
+              </a>
+            </li>
+            <li>
+              <a class="category-tile" href="catalogue.html?categorie=Berline">
+                <svg class="icon category-tile__icon" aria-hidden="true"><use href="assets/icons/sprite.svg#car"></use></svg>
+                <span class="category-tile__name">Berlines</span>
+                <span class="category-tile__text">Confort et grand coffre pour les longs trajets.</span>
+                <span class="category-tile__count">2 modèles</span>
+              </a>
+            </li>
+            <li>
+              <a class="category-tile" href="catalogue.html?categorie=SUV">
+                <svg class="icon category-tile__icon" aria-hidden="true"><use href="assets/icons/sprite.svg#map-pin"></use></svg>
+                <span class="category-tile__name">SUV</span>
+                <span class="category-tile__text">Position de conduite haute et habitacle familial.</span>
+                <span class="category-tile__count">3 modèles</span>
+              </a>
+            </li>
+            <li>
+              <a class="category-tile" href="catalogue.html?categorie=Sportive">
+                <svg class="icon category-tile__icon" aria-hidden="true"><use href="assets/icons/sprite.svg#gauge"></use></svg>
+                <span class="category-tile__name">Sportives</span>
+                <span class="category-tile__text">Performances élevées et plaisir de conduite.</span>
+                <span class="category-tile__count">2 modèles</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section section--alt" aria-labelledby="une-titre">
+        <div class="container stack">
+          <div class="section__header">
+            <h2 id="une-titre">Modèles à la une</h2>
+            <a href="catalogue.html">Tout le catalogue</a>
+          </div>
+          <ul class="grid" role="list">
+            <li>
+              <article class="car-card" data-id="hyundai-tucson">
+                <div class="car-card__inner">
+                  <div class="car-card__media">
+                    <img src="assets/img/vehicules/hyundai-tucson.png" alt="" width="1200" height="750" loading="lazy">
+                  </div>
+                  <div class="car-card__body">
+                    <div>
+                      <p class="car-card__brand">Hyundai</p>
+                      <h3 class="car-card__title"><a href="vehicule.html?id=hyundai-tucson">Tucson Hybride 1.6 T-GDI 2WD Intuitive</a></h3>
+                    </div>
+                    <p class="car-card__badges">
+                      <span class="badge">SUV</span>
+                      <span class="badge">Hybride</span>
+                      <span class="badge badge--success">Disponible en Tunisie</span>
+                    </p>
+                    <ul class="car-card__specs" role="list">
+                      <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#gauge"></use></svg>230 ch</li>
+                      <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#fuel"></use></svg>4,7 L/100 km</li>
+                      <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#cog"></use></svg>Automatique</li>
+                    </ul>
+                    <div class="car-card__footer">
+                      <p class="car-card__price">159 950 <small>DT</small></p>
+                      <div class="car-card__actions" data-js-only hidden>
+                        <button class="btn btn--secondary btn--icon btn--small" type="button" aria-label="Ajouter Hyundai Tucson Hybride 1.6 T-GDI 2WD Intuitive aux favoris" aria-pressed="false" data-favori="hyundai-tucson">
+                          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#heart"></use></svg>
+                        </button>
+                        <button class="btn btn--secondary btn--icon btn--small" type="button" aria-label="Ajouter Hyundai Tucson Hybride 1.6 T-GDI 2WD Intuitive au comparateur" aria-pressed="false" data-comparer="hyundai-tucson">
+                          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#arrow-left-right"></use></svg>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="car-card" data-id="peugeot-208">
+                <div class="car-card__inner">
+                  <div class="car-card__media">
+                    <img src="assets/img/vehicules/peugeot-208.png" alt="" width="1200" height="750" loading="lazy">
+                  </div>
+                  <div class="car-card__body">
+                    <div>
+                      <p class="car-card__brand">Peugeot</p>
+                      <h3 class="car-card__title"><a href="vehicule.html?id=peugeot-208">208 1.2 L Style</a></h3>
+                    </div>
+                    <p class="car-card__badges">
+                      <span class="badge">Citadine</span>
+                      <span class="badge">Essence</span>
+                      <span class="badge badge--success">Disponible en Tunisie</span>
+                    </p>
+                    <ul class="car-card__specs" role="list">
+                      <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#gauge"></use></svg>100 ch</li>
+                      <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#fuel"></use></svg>5,2 L/100 km</li>
+                      <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#cog"></use></svg>Manuelle</li>
+                    </ul>
+                    <div class="car-card__footer">
+                      <p class="car-card__price">63 400 <small>DT</small></p>
+                      <div class="car-card__actions" data-js-only hidden>
+                        <button class="btn btn--secondary btn--icon btn--small" type="button" aria-label="Ajouter Peugeot 208 1.2 L Style aux favoris" aria-pressed="false" data-favori="peugeot-208">
+                          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#heart"></use></svg>
+                        </button>
+                        <button class="btn btn--secondary btn--icon btn--small" type="button" aria-label="Ajouter Peugeot 208 1.2 L Style au comparateur" aria-pressed="false" data-comparer="peugeot-208">
+                          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#arrow-left-right"></use></svg>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="car-card" data-id="mg4">
+                <div class="car-card__inner">
+                  <div class="car-card__media">
+                    <img src="assets/img/vehicules/mg4.png" alt="" width="1200" height="750" loading="lazy">
+                  </div>
+                  <div class="car-card__body">
+                    <div>
+                      <p class="car-card__brand">MG</p>
+                      <h3 class="car-card__title"><a href="vehicule.html?id=mg4">MG4 Electric 51 kWh</a></h3>
+                    </div>
+                    <p class="car-card__badges">
+                      <span class="badge">Compacte</span>
+                      <span class="badge badge--accent">Électrique</span>
+                      <span class="badge badge--muted">Non commercialisée</span>
+                    </p>
+                    <ul class="car-card__specs" role="list">
+                      <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#gauge"></use></svg>170 ch</li>
+                      <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#battery-charging"></use></svg>350 km</li>
+                      <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#cog"></use></svg>Automatique</li>
+                    </ul>
+                    <div class="car-card__footer">
+                      <p class="car-card__price car-card__price--na">Non commercialisée en Tunisie</p>
+                      <div class="car-card__actions" data-js-only hidden>
+                        <button class="btn btn--secondary btn--icon btn--small" type="button" aria-label="Ajouter MG MG4 Electric 51 kWh aux favoris" aria-pressed="false" data-favori="mg4">
+                          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#heart"></use></svg>
+                        </button>
+                        <button class="btn btn--secondary btn--icon btn--small" type="button" aria-label="Ajouter MG MG4 Electric 51 kWh au comparateur" aria-pressed="false" data-comparer="mg4">
+                          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#arrow-left-right"></use></svg>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="atouts-titre">
+        <div class="container stack">
+          <h2 id="atouts-titre">Pourquoi AutoHub ?</h2>
+          <ul class="features" role="list">
+            <li class="feature">
+              <span class="feature__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#sliders-horizontal"></use></svg></span>
+              <h3 class="feature__title">Filtres précis</h3>
+              <p class="feature__text">Catégorie, énergie, budget : trouvez un modèle en quelques clics.</p>
+            </li>
+            <li class="feature">
+              <span class="feature__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#arrow-left-right"></use></svg></span>
+              <h3 class="feature__title">Comparateur</h3>
+              <p class="feature__text">Jusqu'à 3 voitures côte à côte, avec la meilleure valeur mise en évidence.</p>
+            </li>
+            <li class="feature">
+              <span class="feature__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#heart"></use></svg></span>
+              <h3 class="feature__title">Favoris</h3>
+              <p class="feature__text">Gardez vos coups de cœur, sans créer de compte.</p>
+            </li>
+            <li class="feature">
+              <span class="feature__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#info"></use></svg></span>
+              <h3 class="feature__title">Prix en dinars</h3>
+              <p class="feature__text">Des prix relevés sur le marché tunisien, avec leur date et leur source.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="cta-band">
+            <div class="stack">
+              <h2>Vous hésitez entre plusieurs modèles ?</h2>
+              <p>Comparez jusqu'à 3 voitures : prix, puissance, consommation et coffre.</p>
+            </div>
+            <a class="btn btn--primary" href="comparateur.html">Ouvrir le comparateur</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__inner">
+          <div>
+            <p class="site-footer__title">AutoHub</p>
+            <p>Découvrez, comparez et choisissez votre voiture parmi des modèles vendus en Tunisie.</p>
+          </div>
+          <div>
+            <p class="site-footer__title">Navigation</p>
+            <ul class="site-footer__list" role="list">
+              <li><a href="catalogue.html">Catalogue</a></li>
+              <li><a href="comparateur.html">Comparateur</a></li>
+              <li><a href="favoris.html">Favoris</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="site-footer__title">Contact</p>
+            <ul class="site-footer__list" role="list">
+              <li><a href="contact.html">Nous écrire</a></li>
+              <li>Sfax, Tunisie</li>
+            </ul>
+          </div>
+        </div>
+        <p class="site-footer__bottom">© 2026 AutoHub – Projet Intégration Web (IIT Sfax). Prix relevés sur automobile.tn le 02/12/2026, à titre indicatif.</p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
