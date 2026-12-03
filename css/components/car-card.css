@@ -30,6 +30,12 @@
     background: radial-gradient(ellipse at 50% 35%, var(--color-media-from), var(--color-media-to));
   }
 
+  /* <picture> entoure l'image : il doit remplir le cadre lui aussi */
+  .car-card__media picture {
+    display: block;
+    height: 100%;
+  }
+
   .car-card__media img {
     width: 100%;
     height: 100%;
