@@ -1,0 +1,142 @@
+@layer components {
+  /* En-tête collé en haut de l'écran */
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background-color: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .site-header__inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2) var(--space-4);
+    min-height: 4rem;
+  }
+
+  .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-family: var(--font-heading);
+    font-size: var(--text-lg);
+    font-weight: var(--weight-bold);
+    color: var(--color-text);
+    text-decoration: none;
+  }
+
+  .logo .icon {
+    width: 1.75rem;
+    height: 1.75rem;
+    color: var(--color-accent);
+  }
+
+  .site-header__actions {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+  }
+
+  /* Navigation : sans JavaScript, les liens restent visibles sur une ligne qui défile */
+  .nav {
+    flex-basis: 100%;
+    order: 3;
+  }
+
+  .nav__list {
+    display: flex;
+    gap: var(--space-1);
+    overflow-x: auto;
+    padding: 0 0 var(--space-2);
+    list-style: none;
+  }
+
+  .nav__link {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-2) var(--space-3);
+    border-radius: var(--radius-sm);
+    color: var(--color-text-muted);
+    font-weight: var(--weight-semibold);
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .nav__link:hover {
+    color: var(--color-text);
+    background-color: var(--color-surface-alt);
+  }
+
+  /* Page actuelle */
+  .nav__link[aria-current="page"] {
+    color: var(--color-accent);
+    background-color: var(--color-surface-alt);
+  }
+
+  /* Compteur de favoris dans le menu */
+  .nav__count {
+    min-width: 1.25rem;
+    padding-inline: var(--space-1);
+    border-radius: var(--radius-full);
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    font-size: 0.75rem;
+    text-align: center;
+  }
+
+  /* Bouton du menu : affiché seulement quand JavaScript est actif */
+  .nav-toggle {
+    display: none;
+  }
+
+  /* Avec JavaScript (classe .js sur <html>) : menu repliable sur mobile */
+  .js .nav-toggle {
+    display: inline-flex;
+  }
+
+  .js .nav {
+    display: none;
+  }
+
+  .js .nav.is-open {
+    display: block;
+  }
+
+  .js .nav.is-open .nav__list {
+    flex-direction: column;
+  }
+
+  /* Ordinateur : navigation sur la même ligne que le logo */
+  @media (min-width: 64em) {
+    .site-header__inner {
+      flex-wrap: nowrap;
+    }
+
+    .nav,
+    .js .nav {
+      display: block;
+      flex-basis: auto;
+      order: 0;
+      margin-inline-start: auto;
+    }
+
+    /* Bouton de thème tout à droite */
+    .site-header__actions {
+      order: 1;
+    }
+
+    .nav__list,
+    .js .nav.is-open .nav__list {
+      flex-direction: row;
+      padding: 0;
+    }
+
+    .js .nav-toggle {
+      display: none;
+    }
+  }
+}

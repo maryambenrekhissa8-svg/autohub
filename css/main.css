@@ -13,4 +13,11 @@
 @import url("layout.css");
 @import url("utilities.css");
 
-/* 4. Composants (ajoutés à l'étape 5) */
+/* 4. Composants */
+@import url("components/icon.css");
+@import url("components/button.css");
+@import url("components/badge.css");
+@import url("components/header.css");
+@import url("components/footer.css");
+@import url("components/car-card.css");
+@import url("components/form.css");
