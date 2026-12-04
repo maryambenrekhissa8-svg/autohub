@@ -77,3 +77,4 @@ L'IA s'est trompée plusieurs fois. Ces exemples montrent pourquoi il faut toujo
 **Eya Medhioub :**
 
 **Farah Dhib :**
+*Malek Fourati :* L'IA m'a aidée à structurer le fichier JSON des voitures et à écrire le JavaScript des favoris et du comparateur mémorisé. Pendant les tests des pages Favoris et Contact, j'ai dû refaire certaines captures et utiliser Lighthouse sur Edge, car axe n'était pas installé. J'ai appris qu'il faut vérifier chaque fonctionnalité dans le navigateur, et toujours contrôler les fichiers avec git status avant un commit.
