@@ -1,6 +1,6 @@
 # Rapport de tests – Accueil (index.html) + éléments communs (en-tête, menu, thème, pied de page)
 
-Testé par : [prénom nom] – date : [JJ/MM/2026]
+Testé par : Mariem Ben Rekhissa – date : 04/12/2026
 Navigateur : [Chrome / Edge / Firefox + version]
 
 ## 1. Accessibilité automatique (axe DevTools, WCAG 2.2 AA)
@@ -57,6 +57,4 @@ Erreurs attendues : `container-type`, `container-name` et `@container` dans `car
 
 ## 7. Problèmes trouvés et corrections
 
-| Problème | Correction | Commit |
-|---|---|---|
-| | | |
+| La console affiche 21 erreurs 404 (tokens.css, components/icon.css…) pendant l'analyse axe | Aucune : ces requêtes viennent de l'extension axe (axe.js), qui cherche les @import de main.css au mauvais endroit. Sans axe, la console n'a aucune erreur | – |
