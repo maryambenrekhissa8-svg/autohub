@@ -22,6 +22,7 @@
 @import url("components/car-card.css");
 @import url("components/form.css");
 @import url("components/page-header.css");
+@import url("components/toast.css");
 
 /* 5. Styles propres à chaque page */
 @import url("pages/accueil.css");

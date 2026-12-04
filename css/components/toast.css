@@ -1,0 +1,30 @@
+@layer components {
+  /* Petite notification en bas de l'écran après une action */
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: var(--space-5);
+    z-index: 100;
+    max-width: min(90vw, 28rem);
+    padding: var(--space-3) var(--space-5);
+    background-color: var(--color-text);
+    color: var(--color-bg);
+    border-radius: var(--radius-full);
+    box-shadow: var(--shadow-md);
+    font-weight: var(--weight-semibold);
+    text-align: center;
+    opacity: 0;
+    pointer-events: none;
+    transform: translate(-50%, 1rem);
+    transition: opacity var(--duration-normal), transform var(--duration-normal);
+  }
+
+  .toast.is-visible {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+
+  .toast:empty {
+    display: none;
+  }
+}

@@ -8,7 +8,10 @@
   <title>Kia Sportage 1.6 T-GDI 7-DCT Motion – AutoHub</title>
   <link rel="preload" href="assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/space-grotesk-700.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="js/theme-init.js"></script>
   <link rel="stylesheet" href="css/main.css">
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/pages/vehicule.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -44,37 +47,41 @@
 
     <main id="contenu" tabindex="-1">
       <article class="vehicle" data-vehicule="kia-sportage">
-        <section class="page-header">
+        <div class="page-header">
           <div class="container stack">
             <nav class="breadcrumb" aria-label="Fil d'Ariane">
               <ol role="list">
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="catalogue.html">Catalogue</a></li>
-                <li aria-current="page">Kia Sportage 1.6 T-GDI 7-DCT Motion</li>
+                <li aria-current="page" data-v="fil">Kia Sportage 1.6 T-GDI 7-DCT Motion</li>
               </ol>
             </nav>
           </div>
-        </section>
+        </div>
 
         <div class="section">
           <div class="container layout-split vehicle__top">
-            <div class="vehicle__media">
-              <img src="assets/img/vehicules/kia-sportage.png" alt="Kia Sportage 1.6 T-GDI 7-DCT Motion vue de trois quarts avant" width="1200" height="750">
+            <div class="vehicle__media" data-v="media">
+              <picture>
+                <source type="image/avif" srcset="assets/img/vehicules/kia-sportage-600.avif 600w, assets/img/vehicules/kia-sportage-1200.avif 1200w" sizes="(min-width: 64em) 36rem, 92vw">
+                <source type="image/webp" srcset="assets/img/vehicules/kia-sportage-600.webp 600w, assets/img/vehicules/kia-sportage-1200.webp 1200w" sizes="(min-width: 64em) 36rem, 92vw">
+                <img src="assets/img/vehicules/kia-sportage.png" alt="Kia Sportage 1.6 T-GDI 7-DCT Motion vue de trois quarts avant" width="1200" height="750" fetchpriority="high">
+              </picture>
             </div>
             <div class="vehicle__summary stack">
-              <p class="car-card__brand">Kia</p>
-              <h1 class="vehicle__title">Sportage 1.6 T-GDI 7-DCT Motion</h1>
-              <p class="car-card__badges">
+              <p class="car-card__brand" data-v="marque">Kia</p>
+              <h1 class="vehicle__title" data-v="modele">Sportage 1.6 T-GDI 7-DCT Motion</h1>
+              <p class="car-card__badges" data-v="badges">
                 <span class="badge">SUV</span>
                 <span class="badge">Essence</span>
                 <span class="badge badge--success">Disponible en Tunisie</span>
               </p>
-              <p class="vehicle__price">149 980 <small>DT</small></p>
-              <p class="vehicle__price-note">Prix de départ relevé sur automobile.tn le 02/12/2026.</p>
+              <p class="vehicle__price" data-v="prix">149 980 <small>DT</small></p>
+              <p class="vehicle__price-note" data-v="prix-note">Prix de départ relevé sur automobile.tn le 02/12/2026.</p>
               <div class="vehicle__actions">
-                <a class="btn btn--primary" href="contact.html?vehicule=kia-sportage&amp;sujet=essai"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#calendar"></use></svg>Demander un essai</a>
-                <button class="btn btn--secondary" type="button" aria-pressed="false" data-favori="kia-sportage" data-js-only hidden><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#heart"></use></svg>Ajouter aux favoris</button>
-                <button class="btn btn--secondary" type="button" aria-pressed="false" data-comparer="kia-sportage" data-js-only hidden><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#arrow-left-right"></use></svg>Comparer</button>
+                <a class="btn btn--primary" href="contact.html?vehicule=kia-sportage&amp;sujet=essai" data-v="essai"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#calendar"></use></svg><span>Demander un essai</span></a>
+                <button class="btn btn--secondary" type="button" aria-label="Favori : Kia Sportage 1.6 T-GDI 7-DCT Motion" aria-pressed="false" data-favori="kia-sportage" data-js-only hidden><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#heart"></use></svg>Favori</button>
+                <button class="btn btn--secondary" type="button" aria-label="Comparer : Kia Sportage 1.6 T-GDI 7-DCT Motion" aria-pressed="false" data-comparer="kia-sportage" data-js-only hidden><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#arrow-left-right"></use></svg>Comparer</button>
               </div>
             </div>
           </div>
@@ -84,9 +91,9 @@
           <div class="container vehicle__details">
             <section class="stack" aria-labelledby="description-titre">
               <h2 id="description-titre">Présentation</h2>
-              <p>SUV de 5 places avec un coffre de 591 litres. Sa motorisation essence de 150 ch consomme 6,8 L/100 km en cycle mixte. Elle est vendue neuve en Tunisie à partir de 149 980 DT.</p>
+              <p data-v="description">SUV de 5 places avec un coffre de 591 litres. Sa motorisation essence de 150 ch consomme 6,8 L/100 km en cycle mixte. Elle est vendue neuve en Tunisie à partir de 149 980 DT.</p>
               <h3>Points forts</h3>
-              <ul class="highlights" role="list">
+              <ul class="highlights" role="list" data-v="atouts">
                 <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#check"></use></svg>150 ch, 0 à 100 km/h en 9,6 s</li>
                 <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#check"></use></svg>Coffre de 591 litres</li>
                 <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#check"></use></svg>Consommation : 6,8 L/100 km</li>
@@ -95,7 +102,7 @@
             </section>
             <section class="stack" aria-labelledby="fiche-titre">
               <h2 id="fiche-titre">Fiche technique</h2>
-              <dl class="spec-list">
+              <dl class="spec-list" data-v="fiche">
                 <div class="spec-list__item">
                   <dt>Catégorie</dt>
                   <dd>SUV</dd>
@@ -138,7 +145,15 @@
         </div>
       </article>
 
-      <section class="section" aria-labelledby="similaires-titre">
+      <section class="section" data-v="introuvable" hidden>
+        <div class="container empty-state">
+          <h1 class="empty-state__title">Véhicule introuvable</h1>
+          <p>Ce modèle n'existe pas ou n'est plus dans notre catalogue.</p>
+          <a class="btn btn--primary" href="catalogue.html">Retour au catalogue</a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="similaires-titre" data-v="similaires-section">
         <div class="container stack">
           <h2 id="similaires-titre">Véhicules similaires</h2>
           <ul class="grid" role="list" data-similaires>
@@ -146,7 +161,11 @@
               <article class="car-card" data-id="hyundai-tucson">
                 <div class="car-card__inner">
                   <div class="car-card__media">
-                    <img src="assets/img/vehicules/hyundai-tucson.png" alt="" width="1200" height="750" loading="lazy">
+                    <picture>
+                      <source type="image/avif" srcset="assets/img/vehicules/hyundai-tucson-600.avif 600w, assets/img/vehicules/hyundai-tucson-1200.avif 1200w" sizes="(min-width: 80em) 17rem, (min-width: 64em) 24rem, (min-width: 48em) 46vw, 92vw">
+                      <source type="image/webp" srcset="assets/img/vehicules/hyundai-tucson-600.webp 600w, assets/img/vehicules/hyundai-tucson-1200.webp 1200w" sizes="(min-width: 80em) 17rem, (min-width: 64em) 24rem, (min-width: 48em) 46vw, 92vw">
+                      <img src="assets/img/vehicules/hyundai-tucson.png" alt="" width="1200" height="750" loading="lazy" decoding="async">
+                    </picture>
                   </div>
                   <div class="car-card__body">
                     <div>
@@ -166,10 +185,10 @@
                     <div class="car-card__footer">
                       <p class="car-card__price">159 950 <small>DT</small></p>
                       <div class="car-card__actions" data-js-only hidden>
-                        <button class="btn btn--secondary btn--icon btn--small" type="button" aria-label="Ajouter Hyundai Tucson Hybride 1.6 T-GDI 2WD Intuitive aux favoris" aria-pressed="false" data-favori="hyundai-tucson">
+                        <button class="btn btn--secondary btn--icon btn--small" type="button" aria-label="Favori : Hyundai Tucson Hybride 1.6 T-GDI 2WD Intuitive" aria-pressed="false" data-favori="hyundai-tucson">
                           <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#heart"></use></svg>
                         </button>
-                        <button class="btn btn--secondary btn--icon btn--small" type="button" aria-label="Ajouter Hyundai Tucson Hybride 1.6 T-GDI 2WD Intuitive au comparateur" aria-pressed="false" data-comparer="hyundai-tucson">
+                        <button class="btn btn--secondary btn--icon btn--small" type="button" aria-label="Comparer : Hyundai Tucson Hybride 1.6 T-GDI 2WD Intuitive" aria-pressed="false" data-comparer="hyundai-tucson">
                           <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#arrow-left-right"></use></svg>
                         </button>
                       </div>
@@ -182,7 +201,11 @@
               <article class="car-card" data-id="peugeot-3008">
                 <div class="car-card__inner">
                   <div class="car-card__media">
-                    <img src="assets/img/vehicules/peugeot-3008.png" alt="" width="1200" height="750" loading="lazy">
+                    <picture>
+                      <source type="image/avif" srcset="assets/img/vehicules/peugeot-3008-600.avif 600w, assets/img/vehicules/peugeot-3008-1200.avif 1200w" sizes="(min-width: 80em) 17rem, (min-width: 64em) 24rem, (min-width: 48em) 46vw, 92vw">
+                      <source type="image/webp" srcset="assets/img/vehicules/peugeot-3008-600.webp 600w, assets/img/vehicules/peugeot-3008-1200.webp 1200w" sizes="(min-width: 80em) 17rem, (min-width: 64em) 24rem, (min-width: 48em) 46vw, 92vw">
+                      <img src="assets/img/vehicules/peugeot-3008.png" alt="" width="1200" height="750" loading="lazy" decoding="async">
+                    </picture>
                   </div>
                   <div class="car-card__body">
                     <div>
@@ -202,10 +225,10 @@
                     <div class="car-card__footer">
                       <p class="car-card__price car-card__price--na">Non commercialisée en Tunisie</p>
                       <div class="car-card__actions" data-js-only hidden>
-                        <button class="btn btn--secondary btn--icon btn--small" type="button" aria-label="Ajouter Peugeot 3008 1.2 Hybrid 145 e-DCS6 aux favoris" aria-pressed="false" data-favori="peugeot-3008">
+                        <button class="btn btn--secondary btn--icon btn--small" type="button" aria-label="Favori : Peugeot 3008 1.2 Hybrid 145 e-DCS6" aria-pressed="false" data-favori="peugeot-3008">
                           <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#heart"></use></svg>
                         </button>
-                        <button class="btn btn--secondary btn--icon btn--small" type="button" aria-label="Ajouter Peugeot 3008 1.2 Hybrid 145 e-DCS6 au comparateur" aria-pressed="false" data-comparer="peugeot-3008">
+                        <button class="btn btn--secondary btn--icon btn--small" type="button" aria-label="Comparer : Peugeot 3008 1.2 Hybrid 145 e-DCS6" aria-pressed="false" data-comparer="peugeot-3008">
                           <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#arrow-left-right"></use></svg>
                         </button>
                       </div>

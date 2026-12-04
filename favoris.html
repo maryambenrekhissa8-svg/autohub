@@ -8,7 +8,10 @@
   <title>Mes favoris – AutoHub</title>
   <link rel="preload" href="assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/space-grotesk-700.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="js/theme-init.js"></script>
   <link rel="stylesheet" href="css/main.css">
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/pages/favoris.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -77,6 +80,17 @@
           </div>
         </div>
       </div>
+
+      <dialog class="dialog" aria-labelledby="dialog-titre" aria-describedby="dialog-texte" data-dialog-suppression>
+        <form method="dialog" class="dialog__form">
+          <h2 class="dialog__title" id="dialog-titre">Retirer ce favori ?</h2>
+          <p id="dialog-texte" data-dialog-texte>Cette voiture sera retirée de vos favoris.</p>
+          <div class="dialog__actions">
+            <button class="btn btn--secondary" type="submit" value="annuler" autofocus>Annuler</button>
+            <button class="btn btn--primary" type="submit" value="confirmer"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#trash-2"></use></svg>Retirer</button>
+          </div>
+        </form>
+      </dialog>
     </main>
 
     <footer class="site-footer">
