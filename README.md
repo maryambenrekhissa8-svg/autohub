@@ -68,6 +68,8 @@ Résultats détaillés dans `docs/tests/` et captures dans `docs/captures/tests/
 | Validateur W3C HTML | 0 erreur (avertissements `role="list"` voulus) |
 | Validateur W3C CSS | 3 erreurs connues : container query non reconnue par le validateur |
 | Clavier, sans JavaScript, écrans de 360 à 1920 px | OK |
+|Captures finales des 6 pages (ordinateur et mobile) : `docs/captures/final/`. 
+
 
 ## Données
 
@@ -80,8 +82,7 @@ Prix et fiches techniques relevés le 02/12/2026 sur automobile.tn (modèles ven
 | Mariem Ben Rekhissa | maryambenrekhissa8-svg |
 | Eya Medhioub | eya-medhioub |
 | Farah Dhib | farahdhib03 |
-
-Malek Fourati a participé aux étapes 1 à 9 (voir l'historique Git).
+| Malek Fourati | Malekfouratii |.
 
 ## Organisation Git
 
