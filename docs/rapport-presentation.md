@@ -1,7 +1,7 @@
 # Rapport de présentation – AutoHub
 
 Module : Intégration Web – IIT Sfax
-Équipe : Mariem Ben Rekhissa, Eya Medhioub, Farah Dhib (Malek Fourati : étapes 1 à 9)
+Équipe : Mariem Ben Rekhissa, Eya Medhioub, Farah Dhib, Malek Fourati
 Dépôt : https://github.com/maryambenrekhissa8-svg/autohub
 Date : décembre 2026
 
@@ -143,9 +143,51 @@ Rapports détaillés : `docs/tests/`. Captures : `docs/captures/tests/`.
 - Une page de comparaison partageable par lien (déjà possible avec `?v1=…&v2=…`, mais sans bouton « Partager »).
 - Une version en arabe.
 
-## 12. Captures
+## 12. Captures d'écran et fonctionnalités
 
-Voir `docs/captures/final/` : les 6 pages en ordinateur (mode clair) et en mobile (mode sombre).
+Les captures montrent chaque page sur ordinateur et sur mobile. Les modes clair et sombre sont tous les deux représentés. Fichiers : `docs/captures/final/`.
+
+### 12.1 Accueil (mode clair)
+
+![Accueil sur ordinateur](captures/final/accueil-desktop.png)
+![Accueil sur mobile](captures/final/accueil-mobile.png)
+
+Bannière avec un champ de recherche rapide qui envoie vers le catalogue, accès direct aux 5 catégories avec le nombre de modèles, 3 modèles à la une et les avantages du site. Sur ordinateur, la bannière est sur deux colonnes ; sur mobile, tout est empilé et le menu se replie derrière le bouton ☰.
+
+### 12.2 Catalogue (mode clair)
+
+![Catalogue sur ordinateur](captures/final/catalogue-desktop.png)
+![Catalogue sur mobile](captures/final/catalogue-mobile.png)
+
+Les 14 voitures avec leur prix en DT, leurs badges (catégorie, énergie, disponibilité) et leurs caractéristiques principales. Les filtres (recherche, catégorie, énergie, budget, disponibilité) et le tri mettent la liste à jour immédiatement, et le nombre de résultats est annoncé. Sur ordinateur, les filtres forment une colonne à gauche ; sur mobile, ils sont au-dessus de la liste.
+
+### 12.3 Fiche véhicule
+
+![Fiche véhicule sur ordinateur](captures/final/vehicule-desktop.png)
+![Fiche véhicule sur mobile](captures/final/vehicule-mobile.png)
+
+Une seule page, remplie selon le modèle choisi (`vehicule.html?id=…`) : photo, prix et date du relevé, boutons « Demander un essai », Favori et Comparer, présentation, points forts, fiche technique et 3 véhicules similaires.
+
+### 12.4 Comparateur (mode clair)
+
+![Comparateur sur ordinateur](captures/final/comparateur-desktop.png)
+![Comparateur sur mobile](captures/final/comparateur-mobile.png)
+
+Jusqu'à 3 voitures côte à côte. Pour chaque critère, la meilleure valeur reçoit le badge « Meilleur » (prix le plus bas, puissance la plus élevée, etc.). La sélection est mémorisée. Sur mobile, le tableau défile horizontalement.
+
+### 12.5 Favoris (mode sombre)
+
+![Favoris sur ordinateur](captures/final/favoris-desktop.png)
+![Favoris sur mobile](captures/final/favoris-mobile.png)
+
+Les voitures ajoutées avec le bouton ❤️, enregistrées sur l'appareil sans créer de compte. Affichage en grille ou en liste, compteur dans le menu, et fenêtre de confirmation avant de retirer un favori.
+
+### 12.6 Contact (mode sombre)
+
+![Contact sur ordinateur](captures/final/contact-desktop.png)
+![Contact sur mobile](captures/final/contact-mobile.png)
+
+Formulaire vérifié en direct : messages d'erreur clairs sous chaque champ et focus placé sur la première erreur. Il est pré-rempli quand on arrive depuis « Demander un essai ». Les coordonnées sont affichées à côté sur ordinateur, et en dessous sur mobile.
 
 ## 13. Utilisation de l'IA
 

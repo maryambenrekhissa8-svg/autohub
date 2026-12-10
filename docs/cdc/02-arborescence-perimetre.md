@@ -1,4 +1,4 @@
-﻿# 2. Arborescence et périmètre fonctionnel
+# 2. Arborescence et périmètre fonctionnel
 
 ## 2.1 Arborescence des pages
 ```
@@ -15,7 +15,7 @@ Les 6 pages partagent le même en-tête (logo, navigation, bouton de thème) et 
 | Page | Rôle | Contenu principal |
 |---|---|---|
 | Accueil | Page d'entrée | Bannière avec recherche rapide, catégories de voitures, 3 modèles à la une, avantages du site, lien vers le comparateur |
-| Catalogue | *Page liste (12 cartes)* | Filtres, tri, nombre de résultats, grille de cartes véhicules |
+| Catalogue | *Page liste (14 cartes)* | Filtres, tri, nombre de résultats, grille de cartes véhicules |
 | Détail | *Page détail* | Photo, prix, description, caractéristiques techniques, points forts, véhicules similaires |
 | Comparateur | Comparaison | Choix de 3 véhicules, tableau comparatif |
 | Favoris | Liste personnelle | Voitures enregistrées, affichage en grille ou en liste |
@@ -28,7 +28,7 @@ Les 6 pages partagent le même en-tête (logo, navigation, bouton de thème) et 
 | Navigation commune | Toutes | Liens toujours visibles | Menu mobile qui s'ouvre et se ferme (touche Échap) |
 | Mode clair / sombre | Toutes | Suit le réglage de l'appareil | Bouton pour changer, choix mémorisé |
 | Recherche rapide | Accueil | Envoie vers le catalogue | — |
-| Filtres et tri | Catalogue | Les 12 voitures restent affichées | Filtrage instantané par texte, catégorie, énergie et budget ; tri ; nombre de résultats annoncé |
+| Filtres et tri | Catalogue | Les 14 voitures restent affichées | Filtrage instantané par texte, catégorie, énergie et budget ; tri ; nombre de résultats annoncé |
 | Fiche détaillée | Détail | Fiche d'un modèle vedette | Fiche du modèle choisi et véhicules similaires |
 | Favoris | Cartes, détail, favoris | — | Ajouter ou retirer un favori, compteur dans le menu |
 | Comparateur | Cartes, détail, comparateur | — | Jusqu'à 3 voitures, tableau avec la meilleure valeur indiquée |

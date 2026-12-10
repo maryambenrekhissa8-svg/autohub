@@ -30,6 +30,5 @@ Sur mobile, la photo est en haut, suivie du titre, du prix, des boutons et des c
 | Mobile | moins de 768 px | 1 colonne, menu repliable |
 | Tablette | 768 px et plus | 2 colonnes |
 | Ordinateur | 1024 px et plus | Filtres en colonne latérale, navigation en ligne, 3 colonnes |
-Maryam est en train d’écrire
-Rédiger
-Écrire à Projet kais
+
+Les maquettes des pages Comparateur, Favoris et Contact reprennent les mêmes zones communes (en-tête, titre de page, contenu, pied de page). Leur rendu final est présenté dans le rapport de présentation.
